@@ -143,8 +143,22 @@ Click Predict Yield to view the estimated output.
 An internet connection is required for externally loaded fonts and Chart.js.
 
 📸 Application Screenshots
+1. Homepage
+<img width="1900" height="880" alt="image" src="https://github.com/user-attachments/assets/2aa9ed7a-dcb1-4ece-8c2f-9d4d1ea0fff8" />
+2. Input Parameters
+<img width="562" height="878" alt="image" src="https://github.com/user-attachments/assets/bd85c316-8f95-4408-a39e-565004c19da9" />
+3. Prediction Result
+<img width="1010" height="297" alt="image" src="https://github.com/user-attachments/assets/fd11e2c4-ebf0-4402-be66-24dc9518b952" />
+4. Crop Comparison
+<img width="937" height="417" alt="image" src="https://github.com/user-attachments/assets/16555e70-df4e-42da-a8b8-e5cca1442aa6" />
+5. Historical Yield Trends
+<img width="895" height="360" alt="image" src="https://github.com/user-attachments/assets/9a27bad1-8e19-442d-89ce-bd43c54da4b3" />
+6. Seasonal Analysis
+<img width="910" height="365" alt="image" src="https://github.com/user-attachments/assets/69b49fad-0dac-481f-bf7b-962467a34c81" />
+7. Prediction History
+<img width="910" height="252" alt="image" src="https://github.com/user-attachments/assets/469a063a-3f9c-4422-b8b3-e71359dc88eb" />
 
-Screenshots of the application and its main functionalities are available in the screenshots folder.
+
 
 🔮 Future Enhancements
 
